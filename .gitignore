@@ -1,0 +1,51 @@
+# Secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# .NET (api/)
+bin/
+obj/
+*.user
+.vs/
+
+# Flutter (app/)
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+
+# Python (ai/)
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Models, data, photos — these live on Google Drive
+*.pt
+*.onnx
+*.pth
+datasets/
+runs/
+team_photos/
+raw_lots/
+*.zip
+
+# LaTeX build files (docs/)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
